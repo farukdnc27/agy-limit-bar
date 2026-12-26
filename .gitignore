@@ -1,0 +1,51 @@
+# Build outputs & app bundles
+build/
+dist/
+*.app/
+*.dmg
+*.pkg
+*.dSYM/
+*.o
+*.out
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Xcode & IDE files
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+DerivedData/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment, secrets, certificates & local configs
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.cer
+*.crt
+*.secret
+*.secrets
+*credentials*
+*token*
+*.plist
+!Info.plist
+config.local.*
+local.config.*
+
+# Logs & temporary files
+*.log
+tmp/
+temp/
